@@ -1,0 +1,26 @@
+body {
+    background-color: rgba(151, 150, 150, 0.521);
+    color: #000000;
+}
+h1 {
+    text-align: center;
+}
+.idiomas {
+    position: absolute;
+    top: 120px;
+    right: 340px;
+    text-align: left;
+    
+}
+
+.idiomas p {
+    margin: 10px 0;
+}
+
+img {
+    position: absolute;
+    top: 120px;
+    right: 500px;
+    
+
+}
